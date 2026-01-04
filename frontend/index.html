@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SLRMS Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>📚 Smart Library & Student Management</h1>
+
+<section class="container">
+  <div class="panel">
+    <h2>Books</h2>
+    <button onclick="loadBooks()">Load Books</button>
+    <ul id="bookList"></ul>
+  </div>
+
+  <div class="panel">
+    <h2>Students</h2>
+    <button onclick="loadStudents()">Load Students</button>
+    <ul id="studentList"></ul>
+  </div>
+
+  <div class="panel">
+    <h2>Issued Books</h2>
+    <button onclick="loadIssues()">Load Issued Books</button>
+    <ul id="issueList"></ul>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
